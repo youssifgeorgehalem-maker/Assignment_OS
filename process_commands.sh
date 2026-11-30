@@ -1,5 +1,3 @@
-#!/bin/bash
-# Exercises 2-4: start, stop, pause and resume a background process
 echo "== Exercise 2: start a background process =="
 sleep 300 &
 PID=$!
